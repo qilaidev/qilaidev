@@ -40,7 +40,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg" />
-    <img src="assets/projects.svg" alt="开源项目矩阵：cleanplate · PromptPanel · wechat-localmind · whatsapp-localmind · social-cleaner · anyreality-resi-stack · totp-authenticator · metaphysics-engine" width="880" />
+    <img src="assets/projects.svg" alt="开源项目矩阵：cleanplate · PromptPanel · wechat-localmind · agent-localmind · social-cleaner · anyreality-resi-stack · totp-authenticator · metaphysics-engine" width="880" />
   </picture>
 </p>
 
@@ -50,6 +50,7 @@
 | **[PromptPanel](https://github.com/qilaidev/PromptPanel)** | macOS 原生 AI 提示词快速启动器 | Swift 5.10 · AppKit · SwiftUI · SQLite |
 | **[wechat-localmind](https://github.com/qilaidev/wechat-localmind)** | 微信全量聊天记录本地只读提取与 MCP Stdio 服务 | Python · SQLCipher 3/4 · MCP |
 | **[whatsapp-localmind](https://github.com/qilaidev/whatsapp-localmind)** | WhatsApp 全量聊天记录本地只读提取与 MCP Stdio 服务 | Python · SQLite · CoreData · MCP |
+| **[agent-localmind](https://github.com/qilaidev/agent-localmind)** | 只读检索本机 Claude Code 和 Codex 历史会话的 CLI 与 MCP 服务 | Python · SQLite FTS5 · MCP |
 | **[social-cleaner](https://github.com/qilaidev/social-cleaner)** | 跨平台社交合规清理 CLI（B 站 · X/Twitter） | Python · Playwright |
 | **[anyreality-resi-stack](https://github.com/qilaidev/anyreality-resi-stack)** | 自托管多路径 sing-box 边缘网关与双栈路由部署栈 | Shell · Python · systemd |
 | **[totp-authenticator](https://github.com/qilaidev/totp-authenticator)** | 纯静态离线 2FA TOTP PWA · Telegram Mini App | TypeScript · Next.js · WebCrypto |

@@ -101,6 +101,9 @@ PROJECTS = [
     ("wechat-localmind",
      "微信本地全量聊天 SQLCipher 只读原子快照提取与 MCP Server",
      ["Python", "MCP"]),
+    ("agent-localmind",
+     "只读检索本机 Claude Code 与 Codex 历史会话的 CLI 和 MCP 服务",
+     ["Python", "MCP"]),
     ("social-cleaner",
      "Bilibili / X 社媒历史资产合规预检与审计清理 CLI",
      ["Python", "Playwright"]),
@@ -110,6 +113,9 @@ PROJECTS = [
     ("totp-authenticator",
      "纯静态离线优先 RFC 6238 2FA 验证器 PWA 与 Telegram Mini App",
      ["TypeScript", "WebCrypto"]),
+    ("metaphysics-engine",
+     "八字、紫微斗数、六爻与占星无状态排盘引擎，支持 OpenAPI、CLI 和 MCP",
+     ["Node.js", "OpenAPI", "MCP"]),
 ]
 
 # ── Stack lanes (domain-centric) ────────────────────────────────────────

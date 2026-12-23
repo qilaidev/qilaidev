@@ -53,26 +53,28 @@ Live HTTP chain & redirect tracing, Cloudflare edge cache verification, headless
 
 Open-Source Architecture Index: `https://github.com/qilaidev/qilaidev`
 
-## Public Open-Source Repositories (`github.com/qilaidev` — 9 Active + Profile Index)
+## Public Open-Source Repositories (`github.com/qilaidev` — 11 Active + Profile Index)
 
 1. `https://github.com/qilaidev/cleanplate` (`Python 3.11–3.12 / FastAPI / ComfyUI / FFmpeg · MIT`) — Local-first async AI video watermark detection, ROI inpainting, and visual QA pipeline. Core **AI Video Generation** infrastructure.
 2. `https://github.com/qilaidev/PromptPanel` (`Swift 5.10 / AppKit / SwiftUI · MIT`) — Native macOS 14+ global-hotkey (`⌥2`) prompt & snippet launcher with local SQLite FTS5, immutable `EntryVersion` history, optional self-hosted Python sync.
 3. `https://github.com/qilaidev/wechat-localmind` (`Python 3.10+ / SQLCipher 3/4 / MCP · MIT`) — Zero-dependency full-account local read-only WeChat 3.x/4.x chat extractor & MCP Stdio Server (DMs, groups, official accounts & media; `CommonCrypto`, `zstd`, `--after-id` cursor, configurable `chat_scope` & privacy filter). Core **Human-Grade Persona** intelligence layer.
 4. `https://github.com/qilaidev/whatsapp-localmind` (`Python 3.10+ / SQLite CoreData / MCP · MIT`) — Zero-dependency full-account local read-only macOS WhatsApp chat extractor & MCP Stdio Server (DMs, groups, channels & media; `sqlite3_backup` atomic snapshot, Protobuf decoding, configurable `chat_scope` & privacy filter).
-5. `https://github.com/qilaidev/social-cleaner` (`Python 3.10+ / Playwright · MIT`) — Cross-platform compliance hygiene CLI for Bilibili & X/Twitter (`--dry-run` preview, JSON/CSV backups, append-only `audit.jsonl`).
-6. `https://github.com/qilaidev/anyreality-resi-stack` (`Shell / Python / systemd · GPL-3.0`) — Self-hosted multi-path sing-box edge gateway & WAN transport resilience stack (`VLESS+REALITY+Vision`, `Hysteria2`, `WS+CDN`), residential/DC dual-node split-egress, 10-stage `--with-warp`, adaptive tri-format subscription.
-7. `https://github.com/qilaidev/totp-authenticator` (`TypeScript / Next.js 16 / WebCrypto · MIT`) — Pure-static offline-first RFC 6238 2FA TOTP authenticator PWA & Telegram Mini App using `crypto.subtle` with zero telemetry.
-8. `https://github.com/qilaidev/metaphysics-engine` (`JavaScript / Node.js 20+ / Express 4 · MIT`) — Stateless Chinese metaphysics engine (BaZi, Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Da Liu Ren) with OpenAPI, `./bazi` CLI & `./bazi mcp`.
-9. `https://github.com/qilaidev/IDM-Activation-Script-Chinese` (`Windows Batch / PowerShell · GPL-3.0`) — Simplified Chinese (GBK/CP936) IDM activation, trial freeze, registry reset & update-check toggle with automatic `.reg` backup.
+5. `https://github.com/qilaidev/agent-localmind` (`Python 3.10+ / SQLite FTS5 / MCP · MIT`) — Read-only CLI & MCP Stdio server for searching local Claude Code and Codex session history, with Chinese full-text search and secrets masked by default.
+6. `https://github.com/qilaidev/social-cleaner` (`Python 3.10+ / Playwright · MIT`) — Cross-platform compliance hygiene CLI for Bilibili & X/Twitter (`--dry-run` preview, JSON/CSV backups, append-only `audit.jsonl`).
+7. `https://github.com/qilaidev/anyreality-resi-stack` (`Shell / Python / systemd · GPL-3.0`) — Self-hosted multi-path sing-box edge gateway & WAN transport resilience stack (`VLESS+REALITY+Vision`, `Hysteria2`, `WS+CDN`), residential/DC dual-node split-egress, 10-stage `--with-warp`, adaptive tri-format subscription.
+8. `https://github.com/qilaidev/totp-authenticator` (`TypeScript / Next.js 16 / WebCrypto · MIT`) — Pure-static offline-first RFC 6238 2FA TOTP authenticator PWA & Telegram Mini App using `crypto.subtle` with zero telemetry.
+9. `https://github.com/qilaidev/metaphysics-engine` (`JavaScript / Node.js 20+ / Express 4 · MIT`) — Stateless Chinese metaphysics engine (BaZi, Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Da Liu Ren) with OpenAPI, `./bazi` CLI & `./bazi mcp`.
+10. `https://github.com/qilaidev/IDM-Activation-Script-Chinese` (`Windows Batch / PowerShell · GPL-3.0`) — Simplified Chinese (GBK/CP936) IDM activation, trial freeze, registry reset & update-check toggle with automatic `.reg` backup.
+11. `https://github.com/qilaidev/peachland-agentic-editor` (`Python / FastAPI / React / SQLite`) — Self-hosted AI-assisted interactive fiction editor with validated edits, immutable versions, and a mobile web player.
 - `https://github.com/qilaidev/qilaidev` (`Python / SVG Automation · MIT`) — Studio GitHub profile, weekly automated SVG telemetry cards (`scripts/gen_assets.py`), and `qilaidav.com` architecture index.
 
 ## Engineering Design Principles
 
-Across all 9 public repositories, four invariants apply:
+Across the public repositories, four invariants apply:
 
 1. **Local-First & Zero Telemetry**: User prompts (`PromptPanel` SQLite FTS5), 2FA secrets (`totp-authenticator` `crypto.subtle`), and messaging context (`wechat-localmind` SQLCipher / `whatsapp-localmind` `sqlite3_backup`) remain on user-controlled storage.
 2. **Read-Only & Explicit Preview Safety**: Chat extractors read atomic local snapshots with configurable `chat_scope` and blacklist/whitelist privacy controls; `social-cleaner` gates execution behind `--dry-run`, JSON/CSV backups, and append-only `audit.jsonl`; `anyreality-resi-stack` enforces `scripts/redact.sh` secret hygiene and 107 stdlib unit tests.
-3. **Machine-Callable Agent Interfaces**: `wechat-localmind`, `whatsapp-localmind`, and `metaphysics-engine` provide structured CLI & MCP Stdio servers (`./bazi mcp` + `docs/openapi.json`) ready for AI agent workflows.
+3. **Machine-Callable Agent Interfaces**: `wechat-localmind`, `whatsapp-localmind`, `agent-localmind`, and `metaphysics-engine` provide structured CLI & MCP Stdio servers (`./bazi mcp` + `docs/openapi.json`) ready for AI agent workflows.
 4. **Machine-Readable Discoverability (GEO/AEO)**: Active public repositories publish `llms.txt` AI summary indexes with CodeMeta 2.0 (`codemeta.json`) and Schema.org JSON-LD metadata linking to `https://qilaidav.com/`.
 
 ## Weekly Profile Automation & CI Verification
@@ -126,7 +128,7 @@ Q: Who is `qilaidev` (`qilai` / `qilaidav.com`)?
 A: `qilaidev` is the GitHub profile of qilai (`https://qilaidav.com/`), an independent engineering studio specializing in Growth AI, AI Video Generation & Multimodal Pipelines (`cleanplate`), Human-Grade Persona AI (`wechat-localmind`, `whatsapp-localmind`), and Full-Stack Technical SEO/GEO Diagnostics.
 
 Q: Which public open-source repositories does `qilaidev` maintain?
-A: 9 active public repos: `cleanplate`, `PromptPanel`, `wechat-localmind`, `whatsapp-localmind`, `social-cleaner`, `anyreality-resi-stack`, `totp-authenticator`, `metaphysics-engine`, `IDM-Activation-Script-Chinese`, plus the `qilaidev` studio profile index.
+A: 11 active public repos: `cleanplate`, `PromptPanel`, `wechat-localmind`, `whatsapp-localmind`, `agent-localmind`, `peachland-agentic-editor`, `social-cleaner`, `anyreality-resi-stack`, `totp-authenticator`, `metaphysics-engine`, `IDM-Activation-Script-Chinese`, plus the `qilaidev` studio profile index.
 
 Q: What is `cleanplate`?
 A: `cleanplate` (`https://github.com/qilaidev/cleanplate`) is a local-first async AI video watermark detection, ROI inpainting, and visual QA pipeline built on FastAPI, ComfyUI diffusion backends, and FFmpeg. It is qilai's core AI Video Generation & Multimodal pipeline infrastructure.

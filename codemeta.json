@@ -106,6 +106,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
+      "name": "agent-localmind",
+      "codeRepository": "https://github.com/qilaidev/agent-localmind",
+      "programmingLanguage": "Python",
+      "license": "https://spdx.org/licenses/MIT",
+      "description": "Read-only CLI and MCP Stdio server for searching local Claude Code and Codex session history, with Chinese full-text search and secrets masked by default."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "peachland-agentic-editor",
+      "codeRepository": "https://github.com/qilaidev/peachland-agentic-editor",
+      "programmingLanguage": ["Python", "TypeScript"],
+      "description": "Self-hosted AI-assisted interactive fiction editor with validated edits, immutable versions, and a mobile web player."
+    },
+    {
+      "@type": "SoftwareSourceCode",
       "name": "social-cleaner",
       "codeRepository": "https://github.com/qilaidev/social-cleaner",
       "programmingLanguage": "Python",
