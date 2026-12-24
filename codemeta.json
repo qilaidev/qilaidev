@@ -158,6 +158,15 @@
       "programmingLanguage": ["Batchfile", "PowerShell"],
       "license": "https://spdx.org/licenses/GPL-3.0-only",
       "description": "Simplified Chinese (GBK/CP936) localization of IDM Activation Script supporting freeze trial, activation, reset, and update-check toggles with automatic registry backup."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "llm-jailbreak-landscape",
+      "codeRepository": "https://github.com/qilaidev/llm-jailbreak-landscape",
+      "url": "https://qilaidev.github.io/llm-jailbreak-landscape/",
+      "programmingLanguage": "Python",
+      "license": "https://spdx.org/licenses/CC-BY-4.0",
+      "description": "Bilingual directory of LLM jailbreak, prompt injection, abliteration, AI red teaming and guardrail repositories, graded by evidence."
     }
   ]
 }

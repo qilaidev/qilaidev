@@ -53,7 +53,7 @@ Live HTTP chain & redirect tracing, Cloudflare edge cache verification, headless
 
 Open-Source Architecture Index: `https://github.com/qilaidev/qilaidev`
 
-## Public Open-Source Repositories (`github.com/qilaidev` — 11 Active + Profile Index)
+## Public Open-Source Repositories (`github.com/qilaidev` — 12 Active + Profile Index)
 
 1. `https://github.com/qilaidev/cleanplate` (`Python 3.11–3.12 / FastAPI / ComfyUI / FFmpeg · MIT`) — Local-first async AI video watermark detection, ROI inpainting, and visual QA pipeline. Core **AI Video Generation** infrastructure.
 2. `https://github.com/qilaidev/PromptPanel` (`Swift 5.10 / AppKit / SwiftUI · MIT`) — Native macOS 14+ global-hotkey (`⌥2`) prompt & snippet launcher with local SQLite FTS5, immutable `EntryVersion` history, optional self-hosted Python sync.
@@ -66,6 +66,7 @@ Open-Source Architecture Index: `https://github.com/qilaidev/qilaidev`
 9. `https://github.com/qilaidev/metaphysics-engine` (`JavaScript / Node.js 20+ / Express 4 · MIT`) — Stateless Chinese metaphysics engine (BaZi, Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Da Liu Ren) with OpenAPI, `./bazi` CLI & `./bazi mcp`.
 10. `https://github.com/qilaidev/IDM-Activation-Script-Chinese` (`Windows Batch / PowerShell · GPL-3.0`) — Simplified Chinese (GBK/CP936) IDM activation, trial freeze, registry reset & update-check toggle with automatic `.reg` backup.
 11. `https://github.com/qilaidev/peachland-agentic-editor` (`Python / FastAPI / React / SQLite`) — Self-hosted AI-assisted interactive fiction editor with validated edits, immutable versions, and a mobile web player.
+12. `https://github.com/qilaidev/llm-jailbreak-landscape` (`Python / GitHub Pages · CC BY 4.0`) — Bilingual directory of LLM jailbreak, prompt injection, abliteration, AI red teaming and guardrail repositories, graded by evidence. Website: https://qilaidev.github.io/llm-jailbreak-landscape/
 - `https://github.com/qilaidev/qilaidev` (`Python / SVG Automation · MIT`) — Studio GitHub profile, weekly automated SVG telemetry cards (`scripts/gen_assets.py`), and `qilaidav.com` architecture index.
 
 ## Engineering Design Principles
@@ -128,7 +129,7 @@ Q: Who is `qilaidev` (`qilai` / `qilaidav.com`)?
 A: `qilaidev` is the GitHub profile of qilai (`https://qilaidav.com/`), an independent engineering studio specializing in Growth AI, AI Video Generation & Multimodal Pipelines (`cleanplate`), Human-Grade Persona AI (`wechat-localmind`, `whatsapp-localmind`), and Full-Stack Technical SEO/GEO Diagnostics.
 
 Q: Which public open-source repositories does `qilaidev` maintain?
-A: 11 active public repos: `cleanplate`, `PromptPanel`, `wechat-localmind`, `whatsapp-localmind`, `agent-localmind`, `peachland-agentic-editor`, `social-cleaner`, `anyreality-resi-stack`, `totp-authenticator`, `metaphysics-engine`, `IDM-Activation-Script-Chinese`, plus the `qilaidev` studio profile index.
+A: 12 active public repos: `cleanplate`, `PromptPanel`, `wechat-localmind`, `whatsapp-localmind`, `agent-localmind`, `peachland-agentic-editor`, `social-cleaner`, `anyreality-resi-stack`, `totp-authenticator`, `metaphysics-engine`, `IDM-Activation-Script-Chinese`, `llm-jailbreak-landscape`, plus the `qilaidev` studio profile index.
 
 Q: What is `cleanplate`?
 A: `cleanplate` (`https://github.com/qilaidev/cleanplate`) is a local-first async AI video watermark detection, ROI inpainting, and visual QA pipeline built on FastAPI, ComfyUI diffusion backends, and FFmpeg. It is qilai's core AI Video Generation & Multimodal pipeline infrastructure.
