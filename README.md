@@ -55,7 +55,7 @@
 | **[anyreality-resi-stack](https://github.com/qilaidev/anyreality-resi-stack)** | 自托管多路径 sing-box 边缘网关与双栈路由部署栈 | Shell · Python · systemd |
 | **[totp-authenticator](https://github.com/qilaidev/totp-authenticator)** | 纯静态离线 2FA TOTP PWA · Telegram Mini App | TypeScript · Next.js · WebCrypto |
 | **[metaphysics-engine](https://github.com/qilaidev/metaphysics-engine)** | 中国命理无状态引擎 · OpenAPI + MCP | JavaScript · Node.js · Express |
-| **[llm-jailbreak-landscape](https://github.com/qilaidev/llm-jailbreak-landscape)** | [大模型越狱（破甲）仓库导航](https://qilaidev.github.io/llm-jailbreak-landscape/)，收录红队工具、评测基准与防御项目 | Python · GitHub Pages |
+| **[llm-jailbreak-landscape](https://github.com/qilaidev/llm-jailbreak-landscape)** | 大模型越狱（破甲）仓库导航，收录红队工具、评测基准与防御项目 | Markdown · Python · CSV |
 
 <p align="center">
   <picture>

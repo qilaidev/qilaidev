@@ -66,7 +66,7 @@ Open-Source Architecture Index: `https://github.com/qilaidev/qilaidev`
 9. `https://github.com/qilaidev/metaphysics-engine` (`JavaScript / Node.js 20+ / Express 4 · MIT`) — Stateless Chinese metaphysics engine (BaZi, Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Da Liu Ren) with OpenAPI, `./bazi` CLI & `./bazi mcp`.
 10. `https://github.com/qilaidev/IDM-Activation-Script-Chinese` (`Windows Batch / PowerShell · GPL-3.0`) — Simplified Chinese (GBK/CP936) IDM activation, trial freeze, registry reset & update-check toggle with automatic `.reg` backup.
 11. `https://github.com/qilaidev/peachland-agentic-editor` (`Python / FastAPI / React / SQLite`) — Self-hosted AI-assisted interactive fiction editor with validated edits, immutable versions, and a mobile web player.
-12. `https://github.com/qilaidev/llm-jailbreak-landscape` (`Python / GitHub Pages · CC BY 4.0`) — Bilingual directory of LLM jailbreak, prompt injection, abliteration, AI red teaming and guardrail repositories, graded by evidence. Website: https://qilaidev.github.io/llm-jailbreak-landscape/
+12. `https://github.com/qilaidev/llm-jailbreak-landscape` (`Markdown / Python / CSV · CC BY 4.0`) — Bilingual directory of LLM jailbreak, prompt injection, abliteration, AI red teaming and guardrail repositories, graded by evidence.
 - `https://github.com/qilaidev/qilaidev` (`Python / SVG Automation · MIT`) — Studio GitHub profile, weekly automated SVG telemetry cards (`scripts/gen_assets.py`), and `qilaidav.com` architecture index.
 
 ## Engineering Design Principles
